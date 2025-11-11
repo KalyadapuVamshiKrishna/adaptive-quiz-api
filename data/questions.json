@@ -7,28 +7,28 @@
         "flashcards": [
           {
             "question": "Do you remember the formula for calculating Simple Interest?",
-            "answer": "$SI = \\dfrac{PTR}{100}$",
+            "answer": "SI = PTR/100",
             "questions": [
               {
                 "text": "If the principal amount is ₹1000, the rate of interest is 10%, and the time period is 2 years, what is SI?",
                 "difficulty": "Easy",
                 "options": ["₹200", "₹250", "₹100", "₹150"],
                 "key": "Option A",
-                "explanation": "The formula for finding SI is $\\dfrac{PTR}{100}$, where $P,T,$ and $R$ are principal amount, time period, and rate of interest, respectively. Here, $P=₹1000$, $T=2$ years, $R=10\\%$. Then, $SI=\\dfrac{1000\\times 2\\times 10}{100}=200$. Therefore, SI = ₹200."
+                "explanation": "The formula for finding SI is PTR/100, where P,T, and R are principal amount, time period, and rate of interest, respectively. Here, P=₹1000, T=2 years, R=10. Then, SI=(100 x 2 x 10)/100=200. Therefore, SI = ₹200."
               },
               {
                 "text": "Find the SI, if an amount of ₹1500 is deposited for 80 days on a scheme that offers a rate of interest of 7.3% per annum.",
                 "difficulty": "Medium",
                 "options": ["₹25", "₹21", "₹24", "₹27"],
                 "key": "Option C",
-                "explanation": "Since the time period is in days, use $SI=\\dfrac{PTR}{365\\times 100}$. $SI=\\dfrac{1500\\times80\\times7.3}{365\\times100}=₹24$."
+                "explanation": "Since the time period is in days, use SI=PTR/(365 X100). SI=1500 x 80 x 7.3/(365 x 100)=₹24."
               },
               {
                 "text": "A sum becomes ₹4400 in 2 years and ₹5000 in 5 years. Then, what will be the rate of interest?",
                 "difficulty": "Hard",
                 "options": ["4%", "5%", "6%", "7%"],
                 "key": "Option B",
-                "explanation": "Interest for 3 years = 5000 - 4400 = ₹600. Interest for 1 year = ₹200. $R=5\\%$."
+                "explanation": "Interest for 3 years = 5000 - 4400 = ₹600. Interest for 1 year = ₹200. R=5%."
               }
             ]
           }
@@ -39,14 +39,14 @@
         "flashcards": [
           {
             "question": "Do you remember the formula for Compound Interest?",
-            "answer": "$CI = P\\left(1+\\dfrac{R}{100}\\right)^T - P$",
+            "answer": "CI = P(1+(R/100))^T - P",
             "questions": [
               {
                 "text": "If the principal amount is ₹5000, the rate of interest is 20%, and the time period is 2 years, what is CI?",
                 "difficulty": "Easy",
                 "options": ["₹2300", "₹2000", "₹2100", "₹2200"],
                 "key": "Option D",
-                "explanation": "$CI=5000\\left(1+\\dfrac{20}{100}\\right)^2-5000=₹2200$."
+                "explanation": "CI=5000 X (1+(20/100))^2-5000 = ₹2200."
               },
               {
                 "text": "An amount of ₹10000 at 8% per annum is compounded half-yearly. What is the total interest earned at the end of 1 year?",
@@ -60,7 +60,7 @@
                 "difficulty": "Hard",
                 "options": ["25%", "20%", "15%", "30%"],
                 "key": "Option B",
-                "explanation": "$8640 = 5000(1 + R/100)^3 ⇒ R = 20\\%$."
+                "explanation": "8640 = 5000(1 + R/100)^3 ⇒ R = 20%."
               }
             ]
           }
@@ -78,14 +78,14 @@
                 "difficulty": "Easy",
                 "options": ["₹20", "₹25", "₹30", "₹35"],
                 "key": "Option C",
-                "explanation": "$SI=3000×2×10/100=₹600$, $CI=3000(1.1)^2-3000=₹630$. Difference = ₹30."
+                "explanation": "SI=3000×2×10/100=₹600, CI=3000(1.1)^2-3000=₹630. Difference = ₹30."
               },
               {
                 "text": "If the simple interest is 12% annually and the compound interest is 10% annually, find the difference between the interests after 3 years on a sum of ₹4000.",
                 "difficulty": "Medium",
                 "options": ["₹128", "₹122", "₹130", "₹126"],
                 "key": "Option D",
-                "explanation": "$SI=4000×3×12/100=₹1440$, $CI=4000(1.1)^3-4000=₹1324$, Difference=₹126."
+                "explanation": "SI=4000×3×12/100=₹1440, CI=4000(1.1)^3-4000=₹1324, Difference=₹126."
               },
               {
                 "text": "The difference between the compound interest and the simple interest on a certain sum at 12% per annum for two years is ₹810. What is the principal amount?",
